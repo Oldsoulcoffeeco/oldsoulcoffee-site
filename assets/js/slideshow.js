@@ -10,14 +10,14 @@
 
     root.innerHTML = `
       <div class="slide-stage">
-        ${photos.map((p, i) => `<img src="${esc(p.src)}" alt="${esc(p.alt)}" ${i ? 'loading="lazy"' : ""} class="${i ? "" : "is-current"}" aria-hidden="${i ? "true" : "false"}">`).join("")}
+        ${photos.map((p, i) => `<img src="${esc(p.src)}" alt="${esc(p.alt)}" ${i ? 'loading="lazy"' : ""} class="${i ? "" : "is-current"}" aria-hidden="${i ? "true" : "false"}"${p.position ? ` style="object-position:${esc(p.position)}"` : ""}>`).join("")}
         ${photos.length > 1 ? `
           <button type="button" class="slide-arrow prev" aria-label="Previous photo">‹</button>
           <button type="button" class="slide-arrow next" aria-label="Next photo">›</button>
           <span class="slide-count" aria-live="polite"></span>` : ""}
       </div>
       ${photos.length > 1 ? `<div class="slide-thumbs">${photos.map((p, i) =>
-        `<button type="button" data-i="${i}" aria-label="Show photo ${i + 1}: ${esc(p.alt)}"><img src="${esc(p.src.replace(/w=\d+/, "w=240"))}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}`;
+        `<button type="button" data-i="${i}" aria-label="Show photo ${i + 1}: ${esc(p.alt)}"><img src="${esc(p.thumb || p.src.replace(/w=\d+/, "w=240"))}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}`;
 
     const imgs = [...root.querySelectorAll(".slide-stage img")];
     const thumbs = [...root.querySelectorAll(".slide-thumbs button")];

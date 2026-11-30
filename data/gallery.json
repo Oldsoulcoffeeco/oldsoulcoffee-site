@@ -1,5 +1,5 @@
 {
-  "_howto": "To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. The stock photos below (images.unsplash.com) are placeholders to replace with your own. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page.",
+  "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. The stock photos below (images.unsplash.com) are placeholders to replace with your own. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page.",
   "photos": [
     {
       "src": "https://images.unsplash.com/photo-1763208387697-fe0a913bfed9?w=1200&q=80",
@@ -52,28 +52,58 @@
   ],
   "privateEventPhotos": [
     {
-      "src": "https://images.unsplash.com/photo-1741265805852-32186a6d0dd3?w=1400&q=80",
-      "alt": "Cafe seating with tables and lounge chairs"
+      "src": "assets/img/events/event-01.jpg",
+      "thumb": "assets/img/events/event-01-thumb.jpg",
+      "alt": "Guests toasting with iced lattes during a launch party inside Old Soul",
+      "position": "50% 50%"
     },
     {
-      "src": "https://images.unsplash.com/photo-1763647872237-c76e660cf38b?w=1400&q=80",
-      "alt": "Lattes and croissants set out on a table"
+      "src": "assets/img/events/event-02.jpg",
+      "thumb": "assets/img/events/event-02-thumb.jpg",
+      "alt": "Guests mingling by the stone fireplace while a DJ plays",
+      "position": "50% 40%"
     },
     {
-      "src": "https://images.unsplash.com/photo-1766767164066-d2f4571e75d1?w=1400&q=80",
-      "alt": "Barista at the espresso bar"
+      "src": "assets/img/events/event-03.jpg",
+      "thumb": "assets/img/events/event-03-thumb.jpg",
+      "alt": "A DJ set up in front of the stone fireplace",
+      "position": "50% 30%"
     },
     {
-      "src": "https://images.unsplash.com/photo-1769138885103-7d6e2c02fae7?w=1400&q=80",
-      "alt": "A tray of fresh pastries"
+      "src": "assets/img/events/event-04.jpg",
+      "thumb": "assets/img/events/event-04-thumb.jpg",
+      "alt": "A brand launch table set up against the gallery wall",
+      "position": "50% 42%"
     },
     {
-      "src": "https://images.unsplash.com/photo-1780495419766-6f59f08d465f?w=1400&q=80",
-      "alt": "Two lattes and a chocolate croissant"
+      "src": "assets/img/events/event-05.jpg",
+      "thumb": "assets/img/events/event-05-thumb.jpg",
+      "alt": "An event photo backdrop with floral columns",
+      "position": "50% 45%"
     },
     {
-      "src": "https://images.unsplash.com/photo-1758405155772-ef0f0077375c?w=1400&q=80",
-      "alt": "The shop in the evening"
+      "src": "assets/img/events/event-06.jpg",
+      "thumb": "assets/img/events/event-06-thumb.jpg",
+      "alt": "Baristas behind the counter at Old Soul",
+      "position": "50% 40%"
+    },
+    {
+      "src": "assets/img/events/event-07.jpg",
+      "thumb": "assets/img/events/event-07-thumb.jpg",
+      "alt": "Guests relaxing at the outdoor tables",
+      "position": "50% 50%"
+    },
+    {
+      "src": "assets/img/events/event-08.jpg",
+      "thumb": "assets/img/events/event-08-thumb.jpg",
+      "alt": "The Old Soul Coffee Co. storefront",
+      "position": "50% 50%"
+    },
+    {
+      "src": "assets/img/events/event-09.jpg",
+      "thumb": "assets/img/events/event-09-thumb.jpg",
+      "alt": "The Old Soul Coffee Co. sign",
+      "position": "50% 50%"
     }
   ]
 }
