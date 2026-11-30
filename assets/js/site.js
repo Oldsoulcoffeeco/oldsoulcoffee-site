@@ -72,13 +72,13 @@
           <span class="wordmark-main">Old Soul</span>
           <span class="wordmark-sub">Coffee Co.</span>
         </a>
-        <a class="btn mobile-order" href="${esc(orderHref())}"${ext}>Order Now</a>
+        <a class="btn btn--order mobile-order" href="${esc(orderHref())}"${ext}>Order Now</a>
         <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
           <span></span><span></span><span></span>
         </button>
         <nav class="nav" id="site-nav" aria-label="Main">
           ${NAV.map((n) => `<a href="${n.href}"${n.id === page ? ' aria-current="page"' : ""}>${n.label}</a>`).join("")}
-          <a class="btn" href="${esc(orderHref())}"${ext}${page === "order" ? ' aria-current="page"' : ""}>Order Now</a>
+          <a class="btn btn--order" href="${esc(orderHref())}"${ext}${page === "order" ? ' aria-current="page"' : ""}>Order Now</a>
           <div class="nav-social">${socialLinks()}</div>
         </nav>
       </div>`;

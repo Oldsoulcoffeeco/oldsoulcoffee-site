@@ -3,7 +3,7 @@
   const { C, esc } = window.OS;
   const btn = document.getElementById("order-btn");
   btn.innerHTML = C.orderUrl
-    ? `<a class="btn" href="${esc(C.orderUrl)}" target="_blank" rel="noopener">Start a pickup order</a>`
+    ? `<a class="btn btn--order" href="${esc(C.orderUrl)}" target="_blank" rel="noopener">Start a pickup order</a>`
     : `<p class="note">Online ordering link coming soon. In the meantime, stop by and order at the counter.</p>`;
   const live = (C.delivery || []).filter((d) => d.url);
   document.getElementById("delivery-btns").innerHTML = live.length

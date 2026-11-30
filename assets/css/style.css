@@ -15,8 +15,10 @@
   --walnut-3: #8a5c38;
   --cream: #ece2d0;
   --cream-dim: #b8b0a2;
-  --brass: #c49a5a;
-  --brass-2: #dcb67c;
+  --brass: #cf9f58;
+  --brass-2: #e4bf85;
+  --order: #eab563;        /* Order Now: the brightest color on the page */
+  --order-hover: #f4c97f;
   --line: rgba(236, 226, 208, 0.14);
   --line-strong: rgba(236, 226, 208, 0.28);
 
@@ -123,6 +125,15 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .btn[disabled] { opacity: .55; cursor: not-allowed; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
+/* Order Now: brightest, boldest button on every page */
+.btn--order {
+  background: var(--order); border-color: var(--order); color: var(--night);
+  font-weight: 700; letter-spacing: .03em;
+  box-shadow: 0 0 0 4px rgba(234, 181, 99, .16), 0 10px 28px -10px rgba(234, 181, 99, .7);
+}
+.btn--order:hover { background: var(--order-hover); border-color: var(--order-hover); color: var(--night); box-shadow: 0 0 0 6px rgba(234, 181, 99, .22), 0 12px 30px -10px rgba(234, 181, 99, .8); }
+.hero .btn--order { min-height: 54px; padding: 14px 30px; font-size: 1.02rem; }
+
 .text-link { font-weight: 600; color: var(--brass-2); }
 
 /* ---------- header ---------- */
@@ -150,8 +161,8 @@ p { margin: 0 0 1em; max-width: 62ch; }
 }
 .nav a:hover { color: var(--brass-2); }
 .nav a[aria-current="page"] { border-bottom-color: var(--brass); }
-.nav .btn { margin-left: 12px; min-height: 42px; padding: 10px 18px; border-bottom: 1px solid var(--brass); }
-.nav .btn:hover { color: var(--night); }
+.nav .btn { margin-left: 16px; min-height: 46px; padding: 12px 22px; font-size: 1rem; }
+.nav .btn, .nav .btn:hover { color: var(--night); }
 
 .nav-toggle {
   display: none; background: none; border: 1px solid var(--line-strong); color: var(--cream);
@@ -307,6 +318,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 
 /* ---------- split / media blocks ---------- */
 
+.split > * { min-width: 0; }
 .split { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
 .split--flip > :first-child { order: 2; }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } .split--flip > :first-child { order: 0; } }
@@ -510,3 +522,41 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 
 .note { font-size: .9rem; color: var(--cream-dim); }
 hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
+
+/* ---------- slideshow (private events) ---------- */
+
+.slideshow { margin-top: 36px; max-width: 560px; }
+.slide-stage {
+  position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 2px;
+  background: var(--night-2); touch-action: pan-y; user-select: none;
+}
+.slide-stage img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  opacity: 0; transition: opacity .45s ease;
+}
+.slide-stage img.is-current { opacity: 1; }
+.slide-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+  width: 46px; height: 46px; border-radius: 50%; cursor: pointer;
+  background: rgba(26, 32, 31, .72); color: var(--cream); border: 1px solid var(--line-strong);
+  font-size: 1.5rem; line-height: 1; display: grid; place-items: center;
+}
+.slide-arrow:hover { border-color: var(--brass); color: var(--brass-2); }
+.slide-arrow.prev { left: 12px; }
+.slide-arrow.next { right: 12px; }
+.slide-count {
+  position: absolute; right: 12px; bottom: 12px; z-index: 2; font-size: .8rem;
+  background: rgba(26, 32, 31, .72); padding: 3px 9px; border-radius: 2px; color: var(--cream);
+  font-variant-numeric: tabular-nums;
+}
+.slide-thumbs {
+  display: flex; gap: 8px; margin-top: 10px; padding: 8px; overflow-x: auto; scrollbar-width: thin;
+  background: var(--night-2); border: 1px solid var(--line); border-radius: 2px;
+}
+.slide-thumbs button {
+  flex: 0 0 auto; width: 76px; aspect-ratio: 4 / 3; padding: 0; border: 1px solid transparent;
+  border-radius: 2px; overflow: hidden; cursor: pointer; background: none; opacity: .55; transition: opacity .2s, border-color .2s;
+}
+.slide-thumbs button:hover { opacity: .85; }
+.slide-thumbs button[aria-current="true"] { opacity: 1; border-color: var(--brass); }
+.slide-thumbs img { width: 100%; height: 100%; object-fit: cover; }
