@@ -34,7 +34,7 @@ window.OLD_SOUL = {
   */
 
   // Online ordering. Today: the SkyTab Online link. After the move: the Square Online link.
-  orderUrl: null,
+    orderUrl: "https://online.skytab.com/f79ad1d298b659714c04c9882e1aa611/order-settings",
 
   // Delivery apps shown on the Order page (remove any you don't use).
   delivery: [
