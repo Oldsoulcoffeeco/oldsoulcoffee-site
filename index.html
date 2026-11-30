@@ -29,9 +29,10 @@
           </div>
           <p class="hero-meta" id="hero-meta"></p>
         </div>
-        <figure class="hero-photo">
-          <img src="assets/img/espresso.jpg" alt="A double shot of espresso pouring into a glass" width="900" height="1590" fetchpriority="high">
-        </figure>
+        <div class="hero-media">
+          <video class="hero-video" src="assets/img/hero.mp4" poster="assets/img/hero-poster.jpg" autoplay muted playsinline preload="auto"
+            aria-label="Espresso pouring into a glass, ending on the Old Soul Coffee Co. logo"></video>
+        </div>
       </div>
     </section>
 
@@ -100,6 +101,11 @@
       const meta = document.getElementById("hero-meta");
       const today = OS.todayHours();
       meta.innerHTML = [today ? `<strong>${OS.esc(today)}</strong>` : "", OS.esc(OS.fullAddress())].filter(Boolean).map((s) => `<span>${s}</span>`).join("");
+      // Hero video plays once and rests on its last frame (the logo).
+      const v = document.querySelector(".hero-video");
+      if (v && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        v.removeAttribute("autoplay"); v.pause(); v.poster = "assets/img/hero-end.jpg";
+      }
       document.querySelectorAll("[data-order]").forEach((a) => {
         a.href = OS.orderHref();
         if (OS.C.orderUrl) { a.target = "_blank"; a.rel = "noopener"; }
