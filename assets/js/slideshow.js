@@ -27,7 +27,12 @@
       at = (i + photos.length) % photos.length;
       imgs.forEach((img, n) => { img.classList.toggle("is-current", n === at); img.setAttribute("aria-hidden", String(n !== at)); });
       thumbs.forEach((t, n) => t.setAttribute("aria-current", String(n === at)));
-      thumbs[at]?.scrollIntoView({ block: "nearest", inline: "nearest" });
+      const strip = root.querySelector(".slide-thumbs"), t = thumbs[at];
+      if (strip && t) { // scroll only the thumbnail bar, never the page
+        const l = t.offsetLeft - strip.offsetLeft, r = l + t.offsetWidth;
+        if (l < strip.scrollLeft) strip.scrollLeft = l - 8;
+        else if (r > strip.scrollLeft + strip.clientWidth) strip.scrollLeft = r - strip.clientWidth + 8;
+      }
       if (count) count.textContent = `${at + 1} / ${photos.length}`;
     };
     go(0);
