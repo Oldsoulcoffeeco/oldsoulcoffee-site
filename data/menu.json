@@ -2,6 +2,35 @@
   "_howto": "Edit items and prices here; the Menu page, the home page favorites and the Pre-Order form all read from this file. 'featured': true shows an item on the home page. 'preorder': false hides it from the Pre-Order form. Items and prices match the oldsoulcoffeeconj.com and SkyTab menus (Nov 30, 2026).",
   "categories": [
     {
+      "id": "specials",
+      "name": "Specials",
+      "note": "Seasonal, while they last",
+      "items": [
+        {
+          "name": "Chicken Noodle Soup",
+          "price": 8.5
+        },
+        {
+          "name": "Coquito Latte",
+          "price": 8.0
+        },
+        {
+          "name": "Affogato",
+          "price": 9.25
+        },
+        {
+          "name": "Apple Cider Matcha",
+          "price": 8.85,
+          "desc": "Large."
+        },
+        {
+          "name": "Summer Berry Lemonade",
+          "price": 7.5,
+          "desc": "Large."
+        }
+      ]
+    },
+    {
       "id": "coffee",
       "name": "Coffee & Espresso",
       "note": "Organic beans",
