@@ -1,5 +1,5 @@
 {
-  "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. The stock photos below (images.unsplash.com) are placeholders to replace with your own. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page.",
+  "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page.",
   "photos": [
     {
       "src": "assets/img/shop/toasts-and-lattes.jpg",
@@ -52,54 +52,6 @@
     {
       "src": "assets/img/shop/soup-prep.jpg",
       "alt": "Fresh onions, celery and carrots ready for house-made soup"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1763208387697-fe0a913bfed9?w=1200&q=80",
-      "alt": "Latte with leaf art in a black cup"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1623334044303-241021148842?w=1200&q=80",
-      "alt": "Fresh croissants on a tray"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1766767164066-d2f4571e75d1?w=1200&q=80",
-      "alt": "Barista at the espresso bar"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1747712222828-d361033fd4de?w=1200&q=80",
-      "alt": "Espresso poured over iced milk"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1558220829-4694a46bb01f?w=1200&q=80",
-      "alt": "Cappuccino in a brown mug"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1763647872237-c76e660cf38b?w=1200&q=80",
-      "alt": "Latte beside a plate of croissants"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1583165278997-0250ea5d72e2?w=1200&q=80",
-      "alt": "Espresso pulling into a cup"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1741265805852-32186a6d0dd3?w=1200&q=80",
-      "alt": "Cafe seating and bar"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1763473821509-9a383b480844?w=1200&q=80",
-      "alt": "Latte art on a dark table"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1769138885103-7d6e2c02fae7?w=1200&q=80",
-      "alt": "Pastries in the case"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1558416165-5fb04b79b0e7?w=1200&q=80",
-      "alt": "Two espresso shots"
-    },
-    {
-      "src": "https://images.unsplash.com/photo-1695459003559-a84af05f043e?w=1200&q=80",
-      "alt": "Seasonal latte with cinnamon"
     }
   ],
   "privateEventPhotos": [
