@@ -92,18 +92,6 @@
       "thumb": "assets/img/events/event-07-thumb.jpg",
       "alt": "Guests relaxing at the outdoor tables",
       "position": "50% 50%"
-    },
-    {
-      "src": "assets/img/events/event-08.jpg",
-      "thumb": "assets/img/events/event-08-thumb.jpg",
-      "alt": "The Old Soul Coffee Co. storefront",
-      "position": "50% 50%"
-    },
-    {
-      "src": "assets/img/events/event-09.jpg",
-      "thumb": "assets/img/events/event-09-thumb.jpg",
-      "alt": "The Old Soul Coffee Co. sign",
-      "position": "50% 50%"
     }
   ]
 }
