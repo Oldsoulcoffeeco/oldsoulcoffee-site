@@ -42,7 +42,7 @@ window.OLD_SOUL = {
     { name: "DoorDash", url: null }
   ],
 
-  // Gift cards. After the Square switch: the Square eGift card order page.
+  // Gift cards. Today: the SkyTab (Shift4Gift) gift card shop link. After the Square switch: the Square eGift card page.
   giftCards: {
     buyUrl: null,
     balanceUrl: null
@@ -64,8 +64,9 @@ window.OLD_SOUL = {
   // Until this is set, forms tell visitors to email instead.
   formEndpoint: null,
 
-  // Pre-orders: how far ahead a pickup must be booked, in hours.
-  preorderLeadHours: 24,
+  // Pre-Order page button. Leave null to use orderUrl (SkyTab lets customers
+  // choose "Schedule for later"). Set it if SkyTab gives a separate scheduled-order link.
+  preorderUrl: null,
 
   // Events: a public Google Calendar. Until both are set, data/events.json is used.
   calendar: {

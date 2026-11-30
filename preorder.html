@@ -18,51 +18,32 @@
 
   <main id="main">
     <section class="page-banner">
-      <img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=1800&q=80" alt="">
+      <img src="assets/img/events/event-06.jpg" alt="">
       <div class="wrap">
         <h1>Pre-Order</h1>
-        <p class="lede">Planning ahead? Choose your items and a pickup time, and we'll have it ready.</p>
+        <p class="lede">Planning ahead? Order now, pick a pickup time, and we'll have it ready.</p>
       </div>
     </section>
+
     <section class="section">
-      <div class="wrap">
-        <form class="form" data-form="pre-order" novalidate>
-          <div class="preorder-layout">
-            <div class="form">
-              <fieldset>
-                <legend>Your details</legend>
-          <div class="row-2">
-            <div class="field"><label for="po-name">Name <span class="req">*</span></label><input id="po-name" name="name" type="text" autocomplete="name" required></div>
-            <div class="field"><label for="po-phone">Phone <span class="req">*</span></label><input id="po-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="wrap split">
+        <div>
+          <h2>Order ahead, pick up on your time</h2>
+          <p class="lede muted">Skip the wait on busy mornings, or line up coffee and pastries for the office, a meeting or a get-together.</p>
+          <ol class="steps">
+            <li><strong>Choose your items</strong>Browse the full menu and add what you'd like.</li>
+            <li><strong>Pick a pickup time</strong>Choose "Schedule for later" and select the day and time.</li>
+            <li><strong>Pay online and you're set</strong>Your order will be ready and waiting when you arrive.</li>
+          </ol>
+          <div class="btn-row" id="preorder-btn"></div>
+        </div>
+        <div class="board">
+          <div class="board-title">
+            <h2>Made for ordering ahead</h2>
+            <a class="board-note" href="menu.html" style="color:inherit">Full menu</a>
           </div>
-          <div class="field"><label for="po-email">Email <span class="req">*</span></label><input id="po-email" name="email" type="email" autocomplete="email" required></div>
-                <div class="field">
-                  <label for="pickup">Pickup date and time <span class="req">*</span></label>
-                  <input id="pickup" name="pickup" type="datetime-local" step="900" required>
-                  <span class="hint" id="pickup-hint"></span>
-                </div>
-              </fieldset>
-              <fieldset>
-                <legend>Your order</legend>
-                <div class="picker" id="picker"><p class="muted">Loading the menu…</p></div>
-                <input type="hidden" name="items" value="">
-              </fieldset>
-              <div class="field">
-                <label for="po-notes">Notes or allergies</label>
-                <textarea id="po-notes" name="notes" placeholder="Milk choices, extra shots, anything we should know"></textarea>
-              </div>
-              <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-            </div>
-            <aside class="panel order-summary" aria-labelledby="sum-title">
-              <h3 id="sum-title">Your pre-order</h3>
-              <ul id="summary-list"></ul>
-              <div class="total"><span>Estimated total</span><span id="summary-total">$0.00</span></div>
-              <button class="btn" type="submit" style="width:100%">Send pre-order request</button>
-              <p class="note" style="margin-top:14px">No payment now. We'll confirm your order by email or phone, and you pay at pickup.</p>
-              <div class="form-status" role="status" aria-live="polite"></div>
-            </aside>
-          </div>
-        </form>
+          <ul class="items" id="preorder-picks" style="grid-template-columns:1fr"></ul>
+        </div>
       </div>
     </section>
   </main>
@@ -71,8 +52,6 @@
 
   <script src="assets/js/config.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/menu.js"></script>
   <script src="assets/js/preorder.js"></script>
-  <script src="assets/js/forms.js"></script>
 </body>
 </html>

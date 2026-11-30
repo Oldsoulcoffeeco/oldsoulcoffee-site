@@ -1,4 +1,4 @@
-/* Gift Cards page. Set giftCards.buyUrl in config.js (the Square eGift card order page)
+/* Gift Cards page. Set giftCards.buyUrl in config.js (SkyTab gift card shop now, Square eGift page later)
    and the page switches from "at the counter" to online buying. */
 (function () {
   const { C, esc } = window.OS;

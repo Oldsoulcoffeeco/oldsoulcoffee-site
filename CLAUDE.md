@@ -4,7 +4,7 @@ A plain static site: HTML pages, one stylesheet, small JavaScript files and JSON
 
 ## Where things live
 - `assets/js/config.js`: links and contact details (ordering link, gift card link, socials, hours, phone, form endpoint, Google Calendar). Most everyday changes happen here.
-- `data/menu.json`: every menu item and price. Used by the Menu page, the home page favorites ("featured": true) and the Pre-Order form ("preorder": false hides an item).
+- `data/menu.json`: every menu item and price. Used by the Menu page, the home page favorites ("featured": true) and the Pre-Order page board ("preorder": false hides an item there).
 - `data/gallery.json`: Gallery photos. Put new images in `assets/img/gallery/`.
 - `data/events.json`: fallback events, used only until the Google Calendar is connected in config.js.
 - `data/reviews.json`: written automatically by `.github/workflows/reviews.yml`. Don't edit by hand.
@@ -20,4 +20,4 @@ A plain static site: HTML pages, one stylesheet, small JavaScript files and JSON
 - After a change, check the page on a phone-sized screen.
 
 ## Switching ordering from SkyTab to Square
-Change `orderUrl` in config.js to the Square Online link, and `giftCards.buyUrl` to the Square eGift card page. Nothing else changes.
+Change `orderUrl` in config.js to the Square Online link (the Order Now and Pre-Order buttons both use it), and `giftCards.buyUrl` to the Square eGift card page. Nothing else changes.

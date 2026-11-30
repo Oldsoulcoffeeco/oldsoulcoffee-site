@@ -421,6 +421,15 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 
 .panel { background: var(--night-2); border: 1px solid var(--line); border-radius: 2px; padding: clamp(24px, 4vw, 44px); }
 
+/* pre-order steps (a real sequence, so numbered) */
+.steps { list-style: none; counter-reset: step; margin: 8px 0 34px; padding: 0; border-top: 1px solid var(--line); }
+.steps li { counter-increment: step; position: relative; padding: 18px 0 18px 58px; border-bottom: 1px solid var(--line); color: var(--cream-dim); }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 16px; width: 38px; height: 38px; border-radius: 50%;
+  display: grid; place-items: center; border: 1px solid var(--brass); color: var(--brass-2); font-family: var(--serif); font-size: 1.15rem;
+}
+.steps strong { display: block; color: var(--cream); font-weight: 600; margin-bottom: 2px; }
+
 /* pre-order picker */
 .preorder-layout { display: grid; grid-template-columns: 1fr 340px; gap: clamp(28px, 4vw, 56px); align-items: start; }
 @media (max-width: 960px) { .preorder-layout { grid-template-columns: 1fr; } }
