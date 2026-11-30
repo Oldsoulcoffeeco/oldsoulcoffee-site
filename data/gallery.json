@@ -1,5 +1,5 @@
 {
-  "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page.",
+  "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page. Videos go in assets/video/ with a cover image; see assets/js/gallery.js for the format.",
   "photos": [
     {
       "src": "assets/img/shop/toasts-and-lattes.jpg",
@@ -8,6 +8,12 @@
     {
       "src": "assets/img/shop/iced-sunset.jpg",
       "alt": "An iced drink in an Old Soul Coffee Co. cup held up to the sunset"
+    },
+    {
+      "type": "video",
+      "src": "assets/video/gallery-2.mp4",
+      "poster": "assets/video/gallery-2.jpg",
+      "alt": "Icing being poured over fresh cinnamon rolls"
     },
     {
       "src": "assets/img/shop/latte-art.jpg",
@@ -32,6 +38,12 @@
     {
       "src": "assets/img/shop/postcards-latte.jpg",
       "alt": "A latte beside local art prints and postcards on a walnut table"
+    },
+    {
+      "type": "video",
+      "src": "assets/video/gallery-1.mp4",
+      "poster": "assets/video/gallery-1.jpg",
+      "alt": "Fresh sourdough loaves coming out of the oven"
     },
     {
       "src": "assets/img/events/event-08.jpg",
