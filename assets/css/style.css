@@ -586,3 +586,10 @@ hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 }
 .lightbox video { max-width: 94vw; max-height: 84vh; width: auto; height: auto; margin: 0 auto; display: block; }
 .lightbox [hidden] { display: none; }
+
+/* featured event video (Events page) */
+.feature-video { grid-template-columns: 1fr minmax(260px, 380px); }
+.video-frame { position: relative; justify-self: center; width: 100%; }
+.video-frame video { display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 78vh; object-fit: cover; background: #000; }
+.video-frame::after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid var(--brass); opacity: .5; z-index: -1; }
+@media (max-width: 860px) { .feature-video { grid-template-columns: 1fr; } .video-frame { width: calc(100% - 14px); justify-self: start; } }

@@ -2,12 +2,12 @@
   "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page. Videos go in assets/video/ with a cover image; see assets/js/gallery.js for the format.",
   "photos": [
     {
-      "src": "assets/img/shop/toasts-and-lattes.jpg",
-      "alt": "Avocado toast, chicken salad toast and two lattes on a walnut table by the stone fireplace"
+      "src": "assets/img/dinner/sourdough-halves.jpg",
+      "alt": "Halved sourdough loaves, scored and dusted with flour, on a sheet tray"
     },
     {
-      "src": "assets/img/shop/iced-sunset.jpg",
-      "alt": "An iced drink in an Old Soul Coffee Co. cup held up to the sunset"
+      "src": "assets/img/shop/toasts-and-lattes.jpg",
+      "alt": "Avocado toast, chicken salad toast and two lattes on a walnut table by the stone fireplace"
     },
     {
       "type": "video",
@@ -16,28 +16,48 @@
       "alt": "Icing being poured over fresh cinnamon rolls"
     },
     {
-      "src": "assets/img/shop/latte-art.jpg",
-      "alt": "A latte with leaf art on the walnut counter, holiday garland behind"
+      "src": "assets/img/dinner/chef-plating.jpg",
+      "alt": "The chef plating tortellini in the open kitchen under the Old Soul sign"
     },
     {
-      "src": "assets/img/shop/muffins-latte.jpg",
-      "alt": "A latte with leaf art and two blueberry crumb muffins at the counter"
+      "src": "assets/img/shop/iced-sunset.jpg",
+      "alt": "An iced drink in an Old Soul Coffee Co. cup held up to the sunset"
+    },
+    {
+      "src": "assets/img/dinner/dinner-table.jpg",
+      "alt": "House sourdough, whipped butter and an endive salad at a candlelit private dinner"
+    },
+    {
+      "src": "assets/img/shop/latte-rosetta.jpg",
+      "alt": "A close-up of rosetta latte art in a black cup on a walnut table"
+    },
+    {
+      "src": "assets/img/dinner/tortellini.jpg",
+      "alt": "Handmade tortellini in brown butter, served at a private dinner"
     },
     {
       "src": "assets/img/shop/matcha-latte.jpg",
       "alt": "A matcha latte with leaf art on the marble counter"
     },
     {
+      "src": "assets/img/dinner/lemon-tarts.jpg",
+      "alt": "Plating lemon meringue tarts for a private dinner"
+    },
+    {
+      "src": "assets/img/shop/latte-flowers.jpg",
+      "alt": "A latte with cinnamon and leaf art beside fresh flowers on a walnut table"
+    },
+    {
       "src": "assets/img/shop/iced-matcha.jpg",
       "alt": "An iced matcha latte in an Old Soul Coffee Co. cup on the marble counter"
     },
     {
-      "src": "assets/img/shop/chocolate-cake.jpg",
-      "alt": "A layered chocolate cake with a slice cut out, baked in house"
+      "src": "assets/img/dinner/chef-speaking.jpg",
+      "alt": "The chef talking to guests at a long-table private dinner"
     },
     {
-      "src": "assets/img/shop/postcards-latte.jpg",
-      "alt": "A latte beside local art prints and postcards on a walnut table"
+      "src": "assets/img/shop/chocolate-cake.jpg",
+      "alt": "A layered chocolate cake with a slice cut out, baked in house"
     },
     {
       "type": "video",
@@ -46,39 +66,41 @@
       "alt": "Fresh sourdough loaves coming out of the oven"
     },
     {
-      "src": "assets/img/events/event-08.jpg",
-      "alt": "An evening gathering around the stone fireplace"
+      "src": "assets/img/shop/muffins-latte.jpg",
+      "alt": "A latte with leaf art and two blueberry crumb muffins at the counter"
     },
     {
-      "src": "assets/img/shop/latte-flowers.jpg",
-      "alt": "A latte with cinnamon and leaf art beside fresh flowers on a walnut table"
+      "src": "assets/img/dinner/lasagna.jpg",
+      "alt": "A plated lasagna course with olive oil and parmesan"
+    },
+    {
+      "src": "assets/img/shop/postcards-latte.jpg",
+      "alt": "A latte beside local art prints and postcards on a walnut table"
+    },
+    {
+      "src": "assets/img/events/event-08.jpg",
+      "alt": "An evening gathering around the stone fireplace"
     },
     {
       "src": "assets/img/shop/sourdough-loaves.jpg",
       "alt": "Scored organic sourdough loaves rising before they go in the oven"
     },
     {
-      "src": "assets/img/shop/latte-black-cup.jpg",
-      "alt": "A latte with tulip art in a black cup on a walnut table"
-    },
-    {
-      "src": "assets/img/shop/latte-rosetta.jpg",
-      "alt": "A close-up of rosetta latte art in a black cup on a walnut table"
-    },
-    {
-      "src": "assets/img/events/event-09.jpg",
-      "alt": "A plated private dinner course: steak, pomegranate sauce, potato purée and roasted delicata squash"
-    },
-    {
-      "src": "assets/img/events/event-10.jpg",
-      "alt": "Dinner courses being plated in the kitchen for a private event"
-    },
-    {
-      "src": "assets/img/shop/soup-prep.jpg",
-      "alt": "Fresh onions, celery and carrots ready for house-made soup"
+      "src": "assets/img/shop/latte-art.jpg",
+      "alt": "A latte with leaf art on the walnut counter, holiday garland behind"
     }
   ],
   "privateEventPhotos": [
+    {
+      "src": "assets/img/dinner/chef-speaking.jpg",
+      "thumb": "assets/img/dinner/chef-speaking-thumb.jpg",
+      "alt": "The chef talking to guests at a long-table private dinner"
+    },
+    {
+      "src": "assets/img/dinner/dinner-table.jpg",
+      "thumb": "assets/img/dinner/dinner-table-thumb.jpg",
+      "alt": "House sourdough, whipped butter and an endive salad at a candlelit private dinner"
+    },
     {
       "src": "assets/img/events/event-08.jpg",
       "thumb": "assets/img/events/event-08-thumb.jpg",
@@ -86,10 +108,19 @@
       "position": "50% 55%"
     },
     {
-      "src": "assets/img/events/event-09.jpg",
-      "thumb": "assets/img/events/event-09-thumb.jpg",
-      "alt": "A plated private dinner course: steak, pomegranate sauce, potato purée and roasted delicata squash",
-      "position": "50% 50%"
+      "src": "assets/img/dinner/chef-plating.jpg",
+      "thumb": "assets/img/dinner/chef-plating-thumb.jpg",
+      "alt": "The chef plating tortellini in the open kitchen under the Old Soul sign"
+    },
+    {
+      "src": "assets/img/dinner/lemon-tarts.jpg",
+      "thumb": "assets/img/dinner/lemon-tarts-thumb.jpg",
+      "alt": "Plating lemon meringue tarts for a private dinner"
+    },
+    {
+      "src": "assets/img/dinner/tortellini.jpg",
+      "thumb": "assets/img/dinner/tortellini-thumb.jpg",
+      "alt": "Handmade tortellini in brown butter, served at a private dinner"
     },
     {
       "src": "assets/img/events/event-01.jpg",
@@ -98,16 +129,21 @@
       "position": "50% 50%"
     },
     {
-      "src": "assets/img/events/event-02.jpg",
-      "thumb": "assets/img/events/event-02-thumb.jpg",
-      "alt": "Guests mingling by the stone fireplace while a DJ plays",
-      "position": "50% 40%"
-    },
-    {
       "src": "assets/img/events/event-03.jpg",
       "thumb": "assets/img/events/event-03-thumb.jpg",
       "alt": "A DJ set up in front of the stone fireplace",
       "position": "50% 30%"
+    },
+    {
+      "src": "assets/img/dinner/lasagna.jpg",
+      "thumb": "assets/img/dinner/lasagna-thumb.jpg",
+      "alt": "A plated lasagna course with olive oil and parmesan"
+    },
+    {
+      "src": "assets/img/events/event-02.jpg",
+      "thumb": "assets/img/events/event-02-thumb.jpg",
+      "alt": "Guests mingling by the stone fireplace while a DJ plays",
+      "position": "50% 40%"
     },
     {
       "src": "assets/img/events/event-04.jpg",
@@ -122,27 +158,9 @@
       "position": "50% 45%"
     },
     {
-      "src": "assets/img/events/event-06.jpg",
-      "thumb": "assets/img/events/event-06-thumb.jpg",
-      "alt": "Baristas behind the counter at Old Soul",
-      "position": "50% 40%"
-    },
-    {
       "src": "assets/img/events/event-07.jpg",
       "thumb": "assets/img/events/event-07-thumb.jpg",
       "alt": "Guests relaxing at the outdoor tables",
-      "position": "50% 50%"
-    },
-    {
-      "src": "assets/img/events/event-10.jpg",
-      "thumb": "assets/img/events/event-10-thumb.jpg",
-      "alt": "Dinner courses being plated in the kitchen for a private event",
-      "position": "50% 55%"
-    },
-    {
-      "src": "assets/img/events/event-11.jpg",
-      "thumb": "assets/img/events/event-11-thumb.jpg",
-      "alt": "Plated appetizers lined up on the kitchen counter for a private dinner",
       "position": "50% 50%"
     }
   ]
