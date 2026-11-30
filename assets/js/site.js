@@ -68,9 +68,8 @@
     headerEl.className = "site-header";
     headerEl.innerHTML = `
       <div class="wrap header-inner">
-        <a class="wordmark" href="index.html" aria-label="Old Soul Coffee Co. home">
-          <span class="wordmark-main">Old Soul</span>
-          <span class="wordmark-sub">Coffee Co.</span>
+        <a class="wordmark" href="index.html">
+          <img src="assets/img/logo.png" alt="Old Soul Coffee Co. home" width="882" height="476">
         </a>
         <a class="btn btn--order mobile-order" href="${esc(orderHref())}"${ext}>Order Now</a>
         <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -116,6 +115,7 @@
     const embed = "https://www.google.com/maps?q=" + encodeURIComponent(C.mapQuery || fullAddress()) + "&output=embed";
     footerEl.innerHTML = `
       <div class="wrap footer-grid">
+        <img class="footer-logo" src="assets/img/logo.png" alt="Old Soul Coffee Co." width="882" height="476" loading="lazy">
         <div>
           <h2>Visit</h2>
           <address>${esc(C.address?.line1)}<br>${esc(C.address?.city)}, ${esc(C.address?.state)} ${esc(C.address?.zip)}</address>
