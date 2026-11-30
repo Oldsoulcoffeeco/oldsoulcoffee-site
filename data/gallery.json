@@ -2,6 +2,38 @@
   "_howto": "privateEventPhotos: each photo can have a small \"thumb\" image and a \"position\" (which part of the photo to keep in view, e.g. \"50% 30%\"). To add a photo: put the file in assets/img/gallery/ and add a line here like { \"src\": \"assets/img/gallery/patio.jpg\", \"alt\": \"Our patio at sunset\" }. The stock photos below (images.unsplash.com) are placeholders to replace with your own. 'privateEventPhotos' are the photos in the slideshow next to the private event form on the Events page.",
   "photos": [
     {
+      "src": "assets/img/shop/toasts-and-lattes.jpg",
+      "alt": "Avocado toast, chicken salad toast and two lattes on a walnut table by the stone fireplace"
+    },
+    {
+      "src": "assets/img/shop/latte-art.jpg",
+      "alt": "A latte with leaf art on the walnut counter, holiday garland behind"
+    },
+    {
+      "src": "assets/img/shop/matcha-latte.jpg",
+      "alt": "A matcha latte with leaf art on the marble counter"
+    },
+    {
+      "src": "assets/img/shop/chocolate-cake.jpg",
+      "alt": "A layered chocolate cake with a slice cut out, baked in house"
+    },
+    {
+      "src": "assets/img/events/event-08.jpg",
+      "alt": "An evening gathering around the stone fireplace"
+    },
+    {
+      "src": "assets/img/events/event-09.jpg",
+      "alt": "A plated private dinner course: steak, pomegranate sauce, potato purée and roasted delicata squash"
+    },
+    {
+      "src": "assets/img/events/event-10.jpg",
+      "alt": "Dinner courses being plated in the kitchen for a private event"
+    },
+    {
+      "src": "assets/img/shop/soup-prep.jpg",
+      "alt": "Fresh onions, celery and carrots ready for house-made soup"
+    },
+    {
       "src": "https://images.unsplash.com/photo-1763208387697-fe0a913bfed9?w=1200&q=80",
       "alt": "Latte with leaf art in a black cup"
     },
@@ -52,6 +84,18 @@
   ],
   "privateEventPhotos": [
     {
+      "src": "assets/img/events/event-08.jpg",
+      "thumb": "assets/img/events/event-08-thumb.jpg",
+      "alt": "A group gathered in a circle around the stone fireplace for an evening event",
+      "position": "50% 55%"
+    },
+    {
+      "src": "assets/img/events/event-09.jpg",
+      "thumb": "assets/img/events/event-09-thumb.jpg",
+      "alt": "A plated private dinner course: steak, pomegranate sauce, potato purée and roasted delicata squash",
+      "position": "50% 50%"
+    },
+    {
       "src": "assets/img/events/event-01.jpg",
       "thumb": "assets/img/events/event-01-thumb.jpg",
       "alt": "Guests toasting with iced lattes during a launch party inside Old Soul",
@@ -91,6 +135,18 @@
       "src": "assets/img/events/event-07.jpg",
       "thumb": "assets/img/events/event-07-thumb.jpg",
       "alt": "Guests relaxing at the outdoor tables",
+      "position": "50% 50%"
+    },
+    {
+      "src": "assets/img/events/event-10.jpg",
+      "thumb": "assets/img/events/event-10-thumb.jpg",
+      "alt": "Dinner courses being plated in the kitchen for a private event",
+      "position": "50% 55%"
+    },
+    {
+      "src": "assets/img/events/event-11.jpg",
+      "thumb": "assets/img/events/event-11-thumb.jpg",
+      "alt": "Plated appetizers lined up on the kitchen counter for a private dinner",
       "position": "50% 50%"
     }
   ]
