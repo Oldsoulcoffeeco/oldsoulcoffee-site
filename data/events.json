@@ -1,0 +1,21 @@
+{
+  "_howto": "Used only until the Google Calendar is connected in assets/js/config.js. Dates are YYYY-MM-DD, times 24-hour. Delete the sample events before launch.",
+  "events": [
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-11",
+      "start": "18:30",
+      "end": "20:30",
+      "description": "Bring a song, a poem or just yourself.",
+      "sample": true
+    },
+    {
+      "title": "Latte Art Workshop",
+      "date": "2026-12-19",
+      "start": "10:00",
+      "end": "11:30",
+      "description": "Learn the basics of milk steaming and pouring from our baristas.",
+      "sample": true
+    }
+  ]
+}
