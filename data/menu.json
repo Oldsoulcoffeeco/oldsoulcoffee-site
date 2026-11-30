@@ -8,25 +8,28 @@
       "items": [
         {
           "name": "Chicken Noodle Soup",
-          "price": 8.5
+          "price": 8.5,
+          "desc": "Tender chicken, noodles and vegetables in a rich bone broth. Simple, comforting and made in house."
         },
         {
           "name": "Coquito Latte",
-          "price": 8.0
+          "price": 8.0,
+          "desc": "Inspired by the Puerto Rican holiday classic. A double shot of espresso with our coquito made fresh in house from our own recipe, never from a can. The holidays in a cup."
         },
         {
           "name": "Affogato",
-          "price": 9.25
+          "price": 9.25,
+          "desc": "A classic Italian dessert. A double shot of espresso poured over a scoop of vanilla ice cream. Hot and cold, robust and sweet."
         },
         {
           "name": "Apple Cider Matcha",
           "price": 8.85,
-          "desc": "Large."
+          "desc": "Kagoshima matcha, ceremonially prepared and paired with apple cider for a bright, crisp fall drink. Hot or iced, you choose. Large."
         },
         {
           "name": "Summer Berry Lemonade",
           "price": 7.5,
-          "desc": "Large."
+          "desc": "Fresh lemonade mixed with sweet summer berries. No dyes, nothing artificial, with 1/3 of the sugar of a standard refresher. Large."
         }
       ]
     },
