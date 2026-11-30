@@ -1,80 +1,186 @@
 {
-  "_howto": "Edit items and prices here; the Menu page, the home page favorites and the Pre-Order form all read from this file. 'featured': true shows an item on the home page. 'preorder': false hides it from the Pre-Order form. Remove the 'sample' line once the real menu is in.",
-  "sample": true,
+  "_howto": "Edit items and prices here; the Menu page, the home page favorites and the Pre-Order form all read from this file. 'featured': true shows an item on the home page. 'preorder': false hides it from the Pre-Order form. Items and prices match the oldsoulcoffeeconj.com and SkyTab menus (Nov 30, 2026).",
   "categories": [
     {
       "id": "coffee",
       "name": "Coffee & Espresso",
-      "note": "Hot or iced",
+      "note": "Organic beans",
       "items": [
-        { "name": "Drip Coffee", "sizes": [{ "name": "12 oz", "price": 3.25 }, { "name": "16 oz", "price": 3.95 }] },
-        { "name": "Americano", "sizes": [{ "name": "12 oz", "price": 3.95 }, { "name": "16 oz", "price": 4.50 }] },
-        { "name": "Espresso", "price": 3.25, "desc": "A double shot." },
-        { "name": "Cortado", "price": 4.25, "desc": "Espresso cut with an equal part steamed milk." },
-        { "name": "Cappuccino", "sizes": [{ "name": "12 oz", "price": 4.75 }, { "name": "16 oz", "price": 5.25 }] },
-        { "name": "Latte", "sizes": [{ "name": "12 oz", "price": 5.00 }, { "name": "16 oz", "price": 5.75 }], "featured": true, "desc": "Espresso and steamed milk, poured with care." },
-        { "name": "Mocha", "sizes": [{ "name": "12 oz", "price": 5.50 }, { "name": "16 oz", "price": 6.25 }] },
-        { "name": "Cold Brew", "sizes": [{ "name": "16 oz", "price": 5.00 }, { "name": "20 oz", "price": 5.75 }], "desc": "Steeped slow overnight." }
-      ]
-    },
-    {
-      "id": "signature",
-      "name": "Signature Lattes",
-      "note": "Our house favorites",
-      "items": [
-        { "name": "Honey Lavender Latte", "sizes": [{ "name": "12 oz", "price": 6.25 }, { "name": "16 oz", "price": 6.95 }], "featured": true, "desc": "Local honey and a soft note of lavender." },
-        { "name": "Brown Sugar Oat Latte", "sizes": [{ "name": "12 oz", "price": 6.25 }, { "name": "16 oz", "price": 6.95 }], "tags": ["df"], "featured": true, "desc": "Brown sugar, cinnamon and oat milk." },
-        { "name": "Pistachio Latte", "sizes": [{ "name": "12 oz", "price": 6.50 }, { "name": "16 oz", "price": 7.25 }], "tags": ["n"] },
-        { "name": "Maple Cinnamon Latte", "sizes": [{ "name": "12 oz", "price": 6.25 }, { "name": "16 oz", "price": 6.95 }], "desc": "Seasonal." }
+        {
+          "name": "Espresso",
+          "price": 3.75,
+          "desc": "Fresh ground beans for each precisely pulled shot. Our standard shot is a “double shot” producing 2 oz of bold, creamy espresso."
+        },
+        {
+          "name": "Americano",
+          "price": 5.0,
+          "desc": "A double shot of espresso with hot water. This drink is the Italian version of an American drip coffee."
+        },
+        {
+          "name": "Cortado",
+          "price": 5.0,
+          "desc": "A traditional Spanish coffee drink with equal parts milk (2 oz) and espresso (2 oz)."
+        },
+        {
+          "name": "Flat White",
+          "price": 5.75,
+          "desc": "Less milk than a latte but more than a cortado, the Australian flat white has the same ratio as a cappuccino, but instead of a thick milk foam it has a smoother, velvety latte-style milk."
+        },
+        {
+          "name": "Latte",
+          "price": 7.5,
+          "featured": true,
+          "desc": "A traditional Italian drink: a double shot of espresso with 8 oz of milk."
+        },
+        {
+          "name": "Drip Coffee",
+          "sizes": [
+            {
+              "name": "Small 12 oz",
+              "price": 4.25
+            },
+            {
+              "name": "Large 16 oz",
+              "price": 5.25
+            }
+          ],
+          "desc": "Filtered coffee that we’ve elevated to give no acidity or bitterness. Rich, bold flavor, perfectly extracted."
+        },
+        {
+          "name": "Cold Brew",
+          "sizes": [
+            {
+              "name": "Small 8 oz",
+              "price": 6.5
+            },
+            {
+              "name": "Large 12 oz",
+              "price": 7.6
+            }
+          ],
+          "featured": true,
+          "desc": "Organic beans processed in cold reverse osmosis water for a smooth-tasting, high-caffeine drink."
+        }
       ]
     },
     {
       "id": "tea",
-      "name": "Tea & Matcha",
+      "name": "Tea, Matcha & More",
       "items": [
-        { "name": "Chai Latte", "sizes": [{ "name": "12 oz", "price": 5.25 }, { "name": "16 oz", "price": 5.95 }], "featured": true },
-        { "name": "Matcha Latte", "sizes": [{ "name": "12 oz", "price": 5.75 }, { "name": "16 oz", "price": 6.50 }] },
-        { "name": "London Fog", "sizes": [{ "name": "12 oz", "price": 5.00 }, { "name": "16 oz", "price": 5.75 }], "desc": "Earl grey, vanilla and steamed milk." },
-        { "name": "Hot Tea", "price": 3.50, "desc": "Ask about today's selection." }
+        {
+          "name": "Matcha Latte",
+          "price": 8.5,
+          "featured": true,
+          "desc": "Organic first and second harvest matcha from Kagoshima, Japan. This L-theanine rich drink is mixed with milk for a bright and smooth flavor."
+        },
+        {
+          "name": "Chai Tea Latte",
+          "price": 7.0,
+          "featured": true,
+          "desc": "Our chai is an organic blend of spices, more properly known as masala chai. It is served with milk (or a milk alternative) for a smooth taste with just the right amount of spice. Large."
+        },
+        {
+          "name": "Hot Tea",
+          "price": 5.0,
+          "desc": "Pick from our variety of organic teas."
+        },
+        {
+          "name": "Iced Tea",
+          "sizes": [
+            {
+              "name": "Small",
+              "price": 4.2
+            },
+            {
+              "name": "Large",
+              "price": 5.0
+            }
+          ],
+          "desc": "Your choice of our organic teas, brewed in house and served over ice."
+        },
+        {
+          "name": "Hot Chocolate",
+          "price": 5.5,
+          "desc": "A smooth blend of milk (or milk alternative) with an organic cocoa blend."
+        },
+        {
+          "name": "Refresher",
+          "price": 6.5,
+          "desc": "Looking for caffeine free? Our refreshers are always organic and low sugar. Large 16 oz."
+        }
       ]
     },
     {
-      "id": "cold",
-      "name": "Cold Drinks & More",
+      "id": "toast",
+      "name": "Toast & Savory",
+      "note": "Start with our house-made organic sourdough",
       "items": [
-        { "name": "Lemonade", "price": 4.25 },
-        { "name": "Hot Chocolate", "sizes": [{ "name": "12 oz", "price": 4.25 }, { "name": "16 oz", "price": 4.95 }] },
-        { "name": "Steamer", "price": 4.00, "desc": "Steamed milk with your choice of syrup." }
+        {
+          "name": "Avocado Toast",
+          "price": 12.0,
+          "featured": true,
+          "desc": "Made to order: smashed organic avocados on top of house-made organic sourdough bread, topped with salt, pepper, microgreens and garden radishes."
+        },
+        {
+          "name": "Toast with Butter & Jam",
+          "price": 8.0,
+          "desc": "House-made organic sourdough bread, organic butter and your choice of three house-made organic jams. The perfect blend of savory and sweet."
+        },
+        {
+          "name": "Chicken Salad",
+          "price": 15.0,
+          "desc": "Organic chicken breast baked and prepared in house. Fat is trimmed off, no fillers, no celery or fluff to make it appear like more. Pure, real, simple. Comes standard with salt and pepper on a slice of our house-made sourdough bread."
+        },
+        {
+          "name": "Egg",
+          "price": 3.0,
+          "desc": "A perfectly cooked hard-boiled egg: not overcooked and chalky, not undercooked and runny. These organic eggs are hard to beat. Served with salt, fresh cracked pepper and a dash of red pepper flakes."
+        },
+        {
+          "name": "Bacon Cheddar Jalapeño Scone",
+          "price": 8.0,
+          "desc": "Our in-house organic sourdough scone with bacon, cheddar and jalapeño."
+        },
+        {
+          "name": "Bacon Cheddar Scone",
+          "price": 8.0,
+          "desc": "Our in-house organic sourdough scone with bacon and cheddar."
+        }
       ]
     },
     {
-      "id": "food",
-      "name": "Food",
-      "note": "Made to order",
+      "id": "sweets",
+      "name": "Sweets",
+      "note": "Baked in house",
       "items": [
-        { "name": "Avocado Toast", "price": 11.00, "tags": ["v"], "featured": true },
-        { "name": "Chicken Salad Croissant", "price": 13.00, "desc": "House-made chicken salad, lettuce and tomato on a croissant." },
-        { "name": "Breakfast Sandwich", "price": 9.50, "desc": "Egg and cheese, with bacon or sausage." },
-        { "name": "Seasonal Toast", "price": 10.00 }
-      ]
-    },
-    {
-      "id": "pastries",
-      "name": "Pastries & Desserts",
-      "items": [
-        { "name": "Butter Croissant", "price": 4.25, "featured": true },
-        { "name": "Scone", "price": 4.00, "desc": "Flavors change daily." },
-        { "name": "Brownie", "price": 4.50 },
-        { "name": "Muffin", "price": 4.00 },
-        { "name": "Cookie", "price": 3.25 }
+        {
+          "name": "Chocolate Chip Cookie",
+          "price": 6.01,
+          "featured": true,
+          "desc": "Our famous chocolate chip cookie. Large."
+        },
+        {
+          "name": "Sourdough Scone",
+          "price": 6.01,
+          "desc": "Our in-house organic sourdough scone. Choose from a variety of real, simple baked goods."
+        },
+        {
+          "name": "Brownie",
+          "price": 8.25,
+          "tags": [
+            "gf"
+          ],
+          "desc": "We will put this brownie up against any gluten brownie out there. Depth of flavor, not just a watery chocolate taste. This gluten-free feat is a must try."
+        },
+        {
+          "name": "Pumpkin Loaf",
+          "price": 5.5,
+          "desc": "Organic pumpkin at its core with a cream cheese swirl. This moist loaf is a pumpkin lover’s dream."
+        }
       ]
     }
   ],
-  "addons": [
-    { "name": "Milk", "options": [{ "name": "Oat, almond or coconut", "price": 0.75 }] },
-    { "name": "Flavor", "options": [{ "name": "Vanilla, caramel, hazelnut, lavender", "price": 0.75 }, { "name": "Sugar-free vanilla", "price": 0.75 }] },
-    { "name": "Extras", "options": [{ "name": "Extra shot", "price": 1.25 }, { "name": "Cold foam", "price": 1.00 }] }
-  ],
+  "addons": [],
   "tags": {
     "df": "Dairy-free",
     "v": "Vegan",

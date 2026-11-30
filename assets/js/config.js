@@ -15,7 +15,7 @@ window.OLD_SOUL = {
     state: "NJ",
     zip: "07726" // confirm
   },
-  phone: null,               // e.g. "(732) 555-0123"
+  phone: "(732) 614-6369",
   email: "oldsoulcoffeeco@gmail.com",
 
   // Opening hours, Sunday first. Use null for a closed day.
