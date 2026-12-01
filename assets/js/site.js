@@ -45,11 +45,22 @@
     if (!d || !d.open) return "Closed today";
     return `Open today ${fmtTime(d.open)}–${fmtTime(d.close)}`;
   };
+  // Footer hours: days with the same hours are grouped, Monday first (e.g. "Mon–Sat 6am–6pm", "Sunday Closed")
   const hoursTable = () => {
     if (!Array.isArray(C.hours)) return '<p class="muted">Hours coming soon.</p>';
-    return '<table class="hours"><tbody>' + C.hours.map((d, i) =>
-      `<tr class="${i === todayIdx ? "is-today" : ""}"><td>${esc(d.day)}</td><td>${d.note ? esc(d.note) : d.open ? fmtTime(d.open) + "–" + fmtTime(d.close) : "Closed"}</td></tr>`
-    ).join("") + "</tbody></table>";
+    const label = (d) => d.note ? d.note : d.open ? fmtTime(d.open) + "–" + fmtTime(d.close) : "Closed";
+    const week = [1, 2, 3, 4, 5, 6, 0].map((i) => ({ i, day: C.hours[i].day, text: label(C.hours[i]) }));
+    const groups = [];
+    week.forEach((d) => {
+      const g = groups[groups.length - 1];
+      if (g && g.text === d.text) g.days.push(d); else groups.push({ text: d.text, days: [d] });
+    });
+    const short = (d) => d.day.slice(0, 3);
+    return '<table class="hours"><tbody>' + groups.map((g) => {
+      const name = g.days.length === 1 ? g.days[0].day : `${short(g.days[0])}–${short(g.days[g.days.length - 1])}`;
+      const today = g.days.some((d) => d.i === todayIdx);
+      return `<tr class="${today ? "is-today" : ""}"><td>${esc(name)}</td><td>${esc(g.text)}</td></tr>`;
+    }).join("") + "</tbody></table>";
   };
   window.OS.todayHours = todayHours;
 
