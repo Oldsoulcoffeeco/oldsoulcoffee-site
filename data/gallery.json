@@ -104,11 +104,6 @@
   ],
   "privateEventPhotos": [
     {
-      "src": "assets/img/dinner/chef-speaking.jpg",
-      "thumb": "assets/img/dinner/chef-speaking-thumb.jpg",
-      "alt": "The chef talking to guests at a long-table private dinner"
-    },
-    {
       "src": "assets/img/dinner/dinner-table.jpg",
       "thumb": "assets/img/dinner/dinner-table-thumb.jpg",
       "alt": "House sourdough, whipped butter and an endive salad at a candlelit private dinner"
@@ -133,6 +128,11 @@
       "src": "assets/img/dinner/tortellini.jpg",
       "thumb": "assets/img/dinner/tortellini-thumb.jpg",
       "alt": "Handmade tortellini in brown butter, served at a private dinner"
+    },
+    {
+      "src": "assets/img/dinner/chef-speaking.jpg",
+      "thumb": "assets/img/dinner/chef-speaking-thumb.jpg",
+      "alt": "The chef talking to guests at a long-table private dinner"
     },
     {
       "src": "assets/img/events/event-01.jpg",
