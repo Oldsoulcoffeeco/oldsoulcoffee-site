@@ -31,11 +31,10 @@
     facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 21v-7.6h2.56l.38-2.97H13.4V8.54c0-.86.24-1.45 1.47-1.45h1.57V4.43a21 21 0 0 0-2.29-.12c-2.27 0-3.82 1.39-3.82 3.93v2.19H7.77v2.97h2.56V21z"/></svg>'
   };
   const LABELS = { tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" };
-  const socialLinks = (cls) => ["tiktok", "instagram", "facebook"].map((k) => {
-    const url = C.social && C.social[k];
-    const attrs = url ? `href="${esc(url)}" target="_blank" rel="noopener"` : `href="#" data-pending="true"`;
-    return `<a ${attrs} class="${cls || ""}" aria-label="Old Soul on ${LABELS[k]}" title="${LABELS[k]}">${ICONS[k]}</a>`;
-  }).join("");
+  // Only accounts with a link in config.js are shown
+  const socialLinks = (cls) => ["tiktok", "instagram", "facebook"].filter((k) => C.social && C.social[k]).map((k) =>
+    `<a href="${esc(C.social[k])}" target="_blank" rel="noopener" class="${cls || ""}" aria-label="Old Soul on ${LABELS[k]}" title="${LABELS[k]}">${ICONS[k]}</a>`
+  ).join("");
 
   /* ---------- hours ---------- */
   const todayIdx = new Date().getDay();

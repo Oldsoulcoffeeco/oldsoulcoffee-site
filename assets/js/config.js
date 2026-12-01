@@ -57,8 +57,8 @@ window.OLD_SOUL = {
   },
 
   social: {
-    tiktok: null,     // e.g. "https://www.tiktok.com/@oldsoulcoffeeco"
-    instagram: null,  // e.g. "https://www.instagram.com/oldsoulcoffeeco"
+    tiktok: "https://www.tiktok.com/@oldsoulcoffeeco_nj",
+    instagram: "https://www.instagram.com/oldsoulcoffeeco_nj/",
     facebook: null    // e.g. "https://www.facebook.com/OldSoulCoffeeCo"
   },
 
