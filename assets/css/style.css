@@ -593,3 +593,17 @@ hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 .video-frame video { display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 78vh; object-fit: cover; background: #000; }
 .video-frame::after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid var(--brass); opacity: .5; z-index: -1; }
 @media (max-width: 860px) { .feature-video { grid-template-columns: 1fr; } .video-frame { width: calc(100% - 14px); justify-self: start; } }
+
+/* Page hero for tall (portrait) photos: sharp photo on the right over a blurred copy */
+.page-banner--split .banner-bg { filter: blur(26px) brightness(.5) saturate(1.1); transform: scale(1.15); }
+.page-banner--split .banner-photo {
+  position: absolute; top: 0; right: 0; bottom: 0; width: min(58%, 940px); margin: 0; z-index: -1;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%);
+          mask-image: linear-gradient(90deg, transparent 0%, #000 32%);
+}
+.page-banner--split .banner-photo img { position: static; width: 100%; height: 100%; object-fit: cover; opacity: 1; }
+@media (max-width: 760px) {
+  .page-banner--split .banner-photo { width: 100%; -webkit-mask-image: none; mask-image: none; }
+  .page-banner--split .banner-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(26,32,31,.92) 0%, rgba(26,32,31,.55) 55%, rgba(26,32,31,.2) 100%); }
+  .page-banner--split .banner-photo { position: absolute; }
+}
