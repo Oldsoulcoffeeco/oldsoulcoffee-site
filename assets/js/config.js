@@ -59,7 +59,7 @@ window.OLD_SOUL = {
   social: {
     tiktok: "https://www.tiktok.com/@oldsoulcoffeeco_nj",
     instagram: "https://www.instagram.com/oldsoulcoffeeco_nj/",
-    facebook: null    // e.g. "https://www.facebook.com/OldSoulCoffeeCo"
+    facebook: "https://www.facebook.com/profile.php?id=61568572292638"
   },
 
   // Google Business Profile link ("See all reviews" and review cards point here).
