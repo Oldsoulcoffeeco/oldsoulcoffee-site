@@ -607,3 +607,7 @@ hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
   .page-banner--split .banner-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(26,32,31,.92) 0%, rgba(26,32,31,.55) 55%, rgba(26,32,31,.2) 100%); }
   .page-banner--split .banner-photo { position: absolute; }
 }
+
+/* Home: keep "Host Your Next Event With Us" on one line on wider screens */
+.pull--fit { font-size: clamp(1.5rem, 2.35vw, 2.3rem); max-width: none; }
+@media (min-width: 861px) { .pull--fit { white-space: nowrap; } }
