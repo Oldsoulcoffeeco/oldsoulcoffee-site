@@ -687,3 +687,6 @@ body {
 .board-actions { margin-top: 32px; padding-top: 28px; border-top: 1px solid rgba(246,236,217,.22); }
 .board .btn--ghost { color: #f6ecd9; border-color: rgba(246,236,217,.45); }
 .board .btn--ghost:hover { border-color: #f6ecd9; }
+@media (max-width: 760px) {
+  .hearth-band::before { background: linear-gradient(0deg, rgba(21,18,15,.95) 0%, rgba(21,18,15,.82) 55%, rgba(21,18,15,.45) 100%), linear-gradient(180deg, var(--night) 0%, transparent 18%); }
+}
