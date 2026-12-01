@@ -611,3 +611,5 @@ hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 /* Home: keep "Host Your Next Event With Us" on one line on wider screens */
 .pull--fit { font-size: clamp(1.5rem, 2.35vw, 2.3rem); max-width: none; }
 @media (min-width: 861px) { .pull--fit { white-space: nowrap; } }
+.framed--tall { max-width: 460px; }
+.framed--tall img { aspect-ratio: 4 / 5; }
