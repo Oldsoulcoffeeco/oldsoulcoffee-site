@@ -684,3 +684,6 @@ body {
 /* footer: a walnut mantel across the top */
 .site-footer { position: relative; background: var(--night-2); border-top: 0; }
 .site-footer::before { content: ""; display: block; height: 14px; background: linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.45)), var(--walnut-photo) center / 1400px auto; box-shadow: 0 6px 14px rgba(0,0,0,.55); }
+.board-actions { margin-top: 32px; padding-top: 28px; border-top: 1px solid rgba(246,236,217,.22); }
+.board .btn--ghost { color: #f6ecd9; border-color: rgba(246,236,217,.45); }
+.board .btn--ghost:hover { border-color: #f6ecd9; }
