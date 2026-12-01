@@ -27,7 +27,7 @@ window.OLD_SOUL = {
     { day: "Wednesday", open: "6:00", close: "18:00" },
     { day: "Thursday",  open: "6:00", close: "18:00" },
     { day: "Friday",    open: "6:00", close: "18:00" },
-    { day: "Saturday",  note: "Call for hours" }   // waiting on Saturday hours from the shop
+    { day: "Saturday",  open: "6:00", close: "18:00" }
   ],
   /* Example:
   hours: [
