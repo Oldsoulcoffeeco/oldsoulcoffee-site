@@ -20,7 +20,15 @@ window.OLD_SOUL = {
 
   // Opening hours, Sunday first. Use null for a closed day.
   // Set the whole thing to null to show "Hours coming soon".
-  hours: null,
+  hours: [
+    { day: "Sunday",    open: null,   close: null },
+    { day: "Monday",    open: "6:00", close: "18:00" },
+    { day: "Tuesday",   open: "6:00", close: "18:00" },
+    { day: "Wednesday", open: "6:00", close: "18:00" },
+    { day: "Thursday",  open: "6:00", close: "18:00" },
+    { day: "Friday",    open: "6:00", close: "18:00" },
+    { day: "Saturday",  note: "Call for hours" }   // waiting on Saturday hours from the shop
+  ],
   /* Example:
   hours: [
     { day: "Sunday",    open: "8:00", close: "15:00" },

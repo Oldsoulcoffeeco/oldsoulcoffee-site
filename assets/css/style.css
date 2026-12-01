@@ -470,19 +470,18 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 /* ---------- gift cards ---------- */
 
 .giftcard {
-  aspect-ratio: 1.586; max-width: 440px; border-radius: 12px; position: relative; overflow: hidden;
-  background-color: var(--walnut-2);
-  background-image: linear-gradient(135deg, rgba(255,220,170,.10), rgba(0,0,0,.25)), var(--grain), linear-gradient(90deg, #4a2f1b, #6a4428 40%, #553620);
-  background-size: auto, 900px 600px, auto;
-  box-shadow: 0 30px 60px -24px rgba(0,0,0,.75), inset 0 0 0 1px rgba(255,230,190,.12);
-  padding: 28px; display: flex; flex-direction: column; justify-content: space-between; color: #f6ecd9;
-  transform: rotate(-3deg);
+  /* Matches the real Old Soul cards: matte silver with the dark hexagon logo */
+  aspect-ratio: 1.586; width: 100%; max-width: 440px; border-radius: 16px; position: relative; overflow: hidden;
+  background:
+    linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.35) 45%, rgba(255,255,255,0) 60%),
+    linear-gradient(160deg, #d6d6d3 0%, #c3c3c0 45%, #b4b4b1 100%);
+  box-shadow: 0 30px 60px -24px rgba(0,0,0,.8), inset 0 0 0 1px rgba(255,255,255,.35), inset 0 -2px 6px rgba(0,0,0,.12);
+  display: grid; place-items: center; padding: 8%;
+  transform: rotate(-4deg);
 }
-.giftcard .gc-logo { width: 62%; height: auto; }
-.giftcard .gc-name { font-family: var(--serif); font-size: 2rem; line-height: 1; }
-.giftcard .gc-sub { font-family: var(--serif-text); font-style: italic; color: var(--brass-2); }
-.giftcard .gc-foot { display: flex; justify-content: space-between; align-items: end; font-size: .85rem; color: rgba(246,236,217,.75); }
-.giftcard .gc-amt { font-family: var(--serif); font-size: 2.4rem; color: #f6ecd9; }
+.giftcard .gc-logo { width: 92%; height: auto; }
+.giftcard-stack { position: relative; width: 100%; max-width: 440px; }
+.giftcard-stack .giftcard + .giftcard { position: absolute; inset: 0; z-index: -1; transform: rotate(5deg) translate(6%, 7%); filter: brightness(.92); }
 
 .facts { list-style: none; padding: 0; margin: 28px 0 0; border-top: 1px solid var(--line); }
 .facts li { padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--cream-dim); }
@@ -613,3 +612,4 @@ hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 @media (min-width: 861px) { .pull--fit { white-space: nowrap; } }
 .framed--tall { max-width: 460px; }
 .framed--tall img { aspect-ratio: 4 / 5; }
+@media (max-width: 600px) { .giftcard-stack { max-width: 80%; margin-right: 8%; } }

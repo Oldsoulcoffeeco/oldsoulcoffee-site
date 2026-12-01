@@ -42,13 +42,14 @@
   const todayHours = () => {
     if (!Array.isArray(C.hours)) return null;
     const d = C.hours[todayIdx];
+    if (d && d.note) return null;
     if (!d || !d.open) return "Closed today";
     return `Open today ${fmtTime(d.open)}–${fmtTime(d.close)}`;
   };
   const hoursTable = () => {
     if (!Array.isArray(C.hours)) return '<p class="muted">Hours coming soon.</p>';
     return '<table class="hours"><tbody>' + C.hours.map((d, i) =>
-      `<tr class="${i === todayIdx ? "is-today" : ""}"><td>${esc(d.day)}</td><td>${d.open ? fmtTime(d.open) + "–" + fmtTime(d.close) : "Closed"}</td></tr>`
+      `<tr class="${i === todayIdx ? "is-today" : ""}"><td>${esc(d.day)}</td><td>${d.note ? esc(d.note) : d.open ? fmtTime(d.open) + "–" + fmtTime(d.close) : "Closed"}</td></tr>`
     ).join("") + "</tbody></table>";
   };
   window.OS.todayHours = todayHours;
