@@ -55,7 +55,7 @@
         if (!res.ok || out.ok === false) throw new Error(out.error || "send failed");
         form.reset();
         form.dispatchEvent(new CustomEvent("os:sent"));
-        show("ok", `<p><strong>Thanks, ${esc(String(data.name || "").split(" ")[0])}. We got your request.</strong> A confirmation is on its way to ${esc(data.email)}, and we'll be in touch soon.</p>`);
+        show("ok", `<p><strong>Thanks, ${esc(String(data.firstName || data.name || "").split(" ")[0])}. We got your ${data.form === "contact" ? "message" : "request"}.</strong> A confirmation is on its way to ${esc(data.email)}, and we'll be in touch soon.</p>`);
       } catch (err) {
         show("err", `<p>That didn't go through. Please try again, or email us at <a href="mailto:${esc(C.email)}">${esc(C.email)}</a>.</p>`);
       } finally {

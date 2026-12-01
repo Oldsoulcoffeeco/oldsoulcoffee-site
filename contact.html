@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Old Soul Coffee Co.</title>
+  <meta name="description" content="Get in touch with Old Soul Coffee Co. in Manalapan, NJ.">
+  <meta name="theme-color" content="#1a201f">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-banner page-banner--split">
+      <img class="banner-bg" src="assets/img/shop/contact-banner.jpg" alt="">
+      <figure class="banner-photo"><img src="assets/img/shop/contact-banner.jpg" alt="The Old Soul Coffee Co. sign on the storefront" style="object-position: 62% 40%"></figure>
+      <div class="wrap">
+        <h1>Contact</h1>
+        <p class="lede">Questions, feedback or just want to say hello? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split contact-layout">
+        <form class="form panel" data-form="contact" novalidate>
+          <h2 style="font-size:1.9rem;margin-bottom:.2em">Send us a message</h2>
+          <div class="row-2">
+            <div class="field"><label for="c-first">First name <span class="req">*</span></label><input id="c-first" name="firstName" type="text" autocomplete="given-name" required></div>
+            <div class="field"><label for="c-last">Last name <span class="req">*</span></label><input id="c-last" name="lastName" type="text" autocomplete="family-name" required></div>
+          </div>
+          <div class="row-2">
+            <div class="field"><label for="c-email">Email <span class="req">*</span></label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="field"><label for="c-message">Message <span class="req">*</span></label><textarea id="c-message" name="message" required></textarea></div>
+          <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn" type="submit">Send message</button>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+        <div>
+          <ul class="facts" id="contact-facts" style="margin-top:0"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script>
+    (function () {
+      const { C, esc, mapsDirections } = window.OS;
+      const f = (t, d) => `<li><strong>${t}</strong>${d}</li>`;
+      document.getElementById("contact-facts").innerHTML =
+        f("Visit", `${esc(C.address.line1)}, ${esc(C.address.city)}, ${esc(C.address.state)}<br><a href="${mapsDirections()}" target="_blank" rel="noopener">Get directions</a>`) +
+        (C.phone ? f("Call", `<a href="tel:${esc(C.phone.replace(/[^\d+]/g, ""))}">${esc(C.phone)}</a>`) : "") +
+        f("Email", `<a href="mailto:${esc(C.email)}">${esc(C.email)}</a>`) +
+        f("Private events", `Planning a gathering? <a href="events.html#private">Book a private event</a>.`);
+    })();
+  </script>
+</body>
+</html>

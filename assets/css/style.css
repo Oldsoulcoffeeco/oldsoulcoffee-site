@@ -613,3 +613,5 @@ hr.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 .framed--tall { max-width: 460px; }
 .framed--tall img { aspect-ratio: 4 / 5; }
 @media (max-width: 600px) { .giftcard-stack { max-width: 80%; margin-right: 8%; } }
+.contact-layout { grid-template-columns: 1.3fr .9fr; align-items: start; }
+@media (max-width: 860px) { .contact-layout { grid-template-columns: 1fr; } }

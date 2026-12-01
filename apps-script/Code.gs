@@ -18,6 +18,13 @@ var FORMS = {
       ["guests", "Guests"], ["foodDrink", "Food & drink"], ["details", "Details"]
     ]
   },
+  "contact": {
+    tab: "Contact",
+    subject: "New message",
+    fields: [
+      ["firstName", "First name"], ["lastName", "Last name"], ["email", "Email"], ["phone", "Phone"], ["message", "Message"]
+    ]
+  },
   "pre-order": {
     tab: "Pre-Orders",
     subject: "New pre-order request",
@@ -49,6 +56,7 @@ function doPost(e) {
     var f = FORMS[data.form];
     if (!f) return json({ ok: false, error: "Unknown form" });
     if (data.website) return json({ ok: true });                  // spam trap
+    if (!data.name && data.firstName) data.name = (data.firstName + " " + (data.lastName || "")).trim();
     if (!data.name || !data.email) return json({ ok: false, error: "Missing name or email" });
 
     // Simple rate limit: one request per email per 2 minutes
@@ -74,14 +82,15 @@ function doPost(e) {
 
     // Confirm to the customer
     var first = String(clean(data.name)).split(" ")[0];
-    var what = data.form === "pre-order" ? "pre-order" : "private event request";
+    var what = data.form === "pre-order" ? "pre-order" : data.form === "contact" ? "message" : "private event request";
     MailApp.sendEmail({
       to: data.email,
       replyTo: SHOP_EMAIL,
       name: SHOP_NAME,
       subject: "We got your " + what,
       body: "Hi " + first + ",\n\nThanks for reaching out to " + SHOP_NAME + ". We received your " + what +
-            " and will be in touch soon to confirm the details.\n\nHere's what you sent:\n\n" + lines.join("\n") +
+            (data.form === "contact" ? " and will get back to you soon." : " and will be in touch soon to confirm the details.") +
+            "\n\nHere's what you sent:\n\n" + lines.join("\n") +
             "\n\nSee you soon,\n" + SHOP_NAME
     });
 

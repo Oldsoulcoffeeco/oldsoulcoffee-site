@@ -71,7 +71,8 @@
     { id: "preorder", label: "Pre-Order", href: "preorder.html" },
     { id: "gift-cards", label: "Gift Cards", href: "gift-cards.html" },
     { id: "events", label: "Events", href: "events.html" },
-    { id: "gallery", label: "Gallery", href: "gallery.html" }
+    { id: "gallery", label: "Gallery", href: "gallery.html" },
+    { id: "contact", label: "Contact", href: "contact.html" }
   ];
   const ext = C.orderUrl ? ' target="_blank" rel="noopener"' : "";
   const headerEl = document.getElementById("site-header");
